@@ -1,0 +1,15 @@
+node_modules/
+.npm-cache/
+dist/
+tmp/
+*.tsbuildinfo
+:memory:*.ses
+public/models/
+public/ort/
+public/tesseract/core/
+public/tesseract/lang/
+public/tesseract/worker.min.js
+screenshots/debug-*.png
+*.parts
+.DS_Store
+.env
